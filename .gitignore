@@ -1,0 +1,7 @@
+# API 키 등 비밀값 — Git에 올리지 않음
+.env
+
+# 리포트에서 쓰지 않는 사진
+assets/photos/dbf-*
+assets/photos/rb-*
+_review/
