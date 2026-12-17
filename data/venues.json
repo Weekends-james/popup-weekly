@@ -318,5 +318,50 @@
     "name": "블랙퍼플 팝업 @성수"
    }
   ]
+ },
+ {
+  "key": "timessquare",
+  "name": "영등포 타임스퀘어 1F 아트리움",
+  "ids": [
+   "jigumarble"
+  ],
+  "region": "영등포 영중로 15",
+  "size": "1,487㎡ (약 450평)",
+  "sizeSrc": [
+   "패션비즈 기사",
+   "https://fashionbiz.co.kr/article/217727"
+  ],
+  "op": "타임스퀘어",
+  "opSrc": [
+   "타임스퀘어 페이스북",
+   "https://www.facebook.com/mall.timessquare/?locale=ko_KR"
+  ],
+  "rent": "몰 직접 운영 · 아트리움 A/B 구역으로 나눠 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "퍼니포천 소공인 가구전",
+    "2026.09.06~09.07",
+    "https://blog.naver.com/lemoni23/224402924136"
+   ],
+   [
+    "젠젠선물가게",
+    "2026.11.14~11.20",
+    "https://www.instagram.com/p/Dckyuxbk9UO/"
+   ],
+   [
+    "2026 타임스퀘어 크리스마스 마켓 (동시 운영)",
+    "2026.10.31~2027.01.03",
+    "https://popga.co.kr/popup/14551"
+   ]
+  ],
+  "note": "연 800회 이상의 공연·전시를 여는 실내 중앙 광장입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "jigumarble",
+    "name": "지구마불 세계여행4 팝업"
+   }
+  ]
  }
 ]
