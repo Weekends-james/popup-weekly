@@ -44,7 +44,7 @@ function matches(p) {
   if (state.cat !== "all" && state.cat !== "ip" && fieldOf(p) !== state.cat) return false;
   if (state.form !== "all" && !formsOf(p).includes(state.form)) return false;
   if (!state.q) return true;
-  const hay = [p.name, p.brand, p.category, fieldOf(p), ...formsOf(p), p.area, p.venue].join(" ").toLowerCase();
+  const hay = [p.name, p.brand, p.category, fieldOf(p), ...formsOf(p), p.area, p.venue, ...(p.contents || []), ...(p.goodsTypes || [])].join(" ").toLowerCase();
   return state.q.toLowerCase().split(/\s+/).every(t => hay.includes(t));
 }
 
@@ -122,7 +122,11 @@ function detailHTML(p) {
     ["point", "위켄즈 적용 포인트", "", ""]
   ];
   const cnt = k => (ph[k] || []).length;
-  return facts +
+  const nv = p.novel ? (p.novel.length
+    ? `<div class="novel"><h4><span>NEW</span>새로운 시도</h4><ul>${p.novel.map(n => `<li><em>${esc(n.kind)}</em><b>${esc(n.t)}</b><p>${esc(n.d)}</p></li>`).join("")}</ul><p class="novel-basis">${esc(p.novel[0].basis)}</p></div>`
+    : `<div class="novel none"><h4><span>NEW</span>새로운 시도</h4><p>미확인</p></div>`) : "";
+  const typ = (p.contents || p.goodsTypes) ? `<div class="types"><span class="tlab">컨텐츠</span>${(p.contents || []).map(c => `<span class="tchip c">${esc(c)}</span>`).join("")}<span class="tlab">굿즈</span>${(p.goodsTypes || []).map(c => `<span class="tchip g">${esc(c)}</span>`).join("")}</div>` : "";
+  return facts + typ + nv +
     `<div class="tabs" role="tablist">${tabs.map(([k, l, s, cls], i) =>
       `<button class="tab" role="tab" data-tab="${k}" aria-selected="${i === 0}">${l}${cnt(k) ? ` <span class="src">사진 ${cnt(k)}</span>` : ""}${s ? ` <span class="src ${cls}">${s}</span>` : ""}</button>`).join("")}</div>
     <div class="panel active" data-panel="zones">${gallery(p, "zones")}<ol class="zone-list">${d.zones.map(([t, v]) => `<li><b>${esc(t)}</b>${esc(v)}</li>`).join("")}</ol></div>
@@ -147,7 +151,7 @@ function render() {
           <div class="d">${fmt(p.open)}<span>– ${fmt(p.end)}</span></div>
         </div>
         <div>
-          <div class="item-cat">${p.ip ? '<span class="pill ip">IP</span>' : ""}${p.deep ? '<span class="pill">심층분석</span>' : ""}<span>${esc(fieldOf(p))}</span>${formsOf(p).map(f => `<span class="pill line">${esc(f)}</span>`).join("")}</div>
+          <div class="item-cat">${p.ip ? '<span class="pill ip">IP</span>' : ""}${p.deep ? '<span class="pill">심층분석</span>' : ""}${(p.novel || []).length ? '<span class="pill new">새로운 시도</span>' : ""}<span>${esc(fieldOf(p))}</span>${formsOf(p).map(f => `<span class="pill line">${esc(f)}</span>`).join("")}</div>
           <div class="item-title">${esc(p.name)}</div>
           <div class="item-meta"><span>${esc(p.brand)}</span><span>${esc(p.venue)}</span>${p.reserve ? `<span>${esc(p.reserve)}</span>` : ""}${p.views ? `<span>팝가 조회 ${num(p.views)}</span>` : ""}</div>
           ${p.oneLine ? `<p class="one-line">${esc(p.oneLine)}</p>` : ""}
@@ -321,34 +325,39 @@ $("#devTable").addEventListener("click", e => { const a = e.target.closest("[dat
   // distribution donuts (field · area)
   const dist = $("#dist");
   if (dist && POPUPS.length) {
-    const PAL = ["#FF671D", "#257DE0", "#00B894", "#F2A600", "#EE7FAC"], OTHER = "#A5A5A5";
-    const tally = (fn) => {
-      const m = {}; POPUPS.forEach(p => { const k = fn(p) || "미확인"; m[k] = (m[k] || 0) + 1; });
+    const PAL = ["#FF671D", "#338CED", "#00A888", "#D28E05", "#E24D8B", "#0AAC23", "#9887EF"], OTHER = "#6E6E6E";
+    const tally = (fn, max = 5) => {
+      const m = {}; POPUPS.forEach(p => { let ks = fn(p); ks = Array.isArray(ks) ? ks : [ks || "미확인"]; ks.forEach(k => { m[k] = (m[k] || 0) + 1; }); });
       let arr = Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko"));
       // 2건 이상만 따로 보여주고(최대 5개), 나머지 1건짜리는 '기타'로 묶어 임의 선택을 피한다
-      let keep = arr.filter(x => x[1] >= 2).slice(0, 5); if (!keep.length) keep = arr.slice(0, 5);
+      let keep = arr.filter(x => x[1] >= 2).slice(0, max); if (!keep.length) keep = arr.slice(0, max);
       const rest = arr.filter(x => !keep.includes(x));
       if (rest.length > 1) arr = keep.concat([["기타", rest.reduce((n, x) => n + x[1], 0), rest.map(x => x[0])]]);
       return arr.map(([k, n, more], i) => ({ k, n, more, c: k === "기타" ? OTHER : PAL[i] }));
     };
-    const N = POPUPS.length, R = 70, r = 46, C = 80;
+    const R = 70, r = 48, C = 80;
     const pt = (a, rad) => [C + rad * Math.sin(a), C - rad * Math.cos(a)];
     const arc = (a0, a1) => {
       if (a1 - a0 >= Math.PI * 2 - 1e-6) a1 = a0 + Math.PI * 2 - 1e-4;
       const L = a1 - a0 > Math.PI ? 1 : 0, [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R), [x2, y2] = pt(a1, r), [x3, y3] = pt(a0, r);
       return `M${x0.toFixed(2)} ${y0.toFixed(2)}A${R} ${R} 0 ${L} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}L${x2.toFixed(2)} ${y2.toFixed(2)}A${r} ${r} 0 ${L} 0 ${x3.toFixed(2)} ${y3.toFixed(2)}Z`;
     };
-    const block = (title, key, arr) => {
-      let a = 0;
+    const block = (title, sub, key, arr, unit) => {
+      const N = arr.reduce((n, d) => n + d.n, 0); let a = 0;
       const segs = arr.map((d, i) => { const a0 = a; a += d.n / N * Math.PI * 2;
         const tip = d.more ? `${d.k} ${d.n}건 (${d.more.join(", ")})` : `${d.k} ${d.n}건 · ${Math.round(d.n / N * 100)}%`;
         return `<path class="pie-seg" d="${arc(a0, a)}" fill="${d.c}" data-k="${key}" data-v="${esc(d.k)}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></path>`; }).join("");
       const leg = arr.map((d, i) => `<li><button data-k="${key}" data-v="${esc(d.k)}" data-i="${i}"${d.more ? ` title="${esc(d.more.join(", "))}"` : ""}><i style="background:${d.c}"></i><span class="lg-k">${esc(d.k)}</span><b>${d.n}</b><span class="lg-p">${Math.round(d.n / N * 100)}%</span></button>${d.more ? `<p class="lg-more">${esc(d.more.join(" · "))}</p>` : ""}</li>`).join("");
-      return `<figure class="pie" data-key="${key}"><figcaption>${title}<span>${N}건 기준</span></figcaption>
-        <div class="pie-body"><svg viewBox="0 0 160 160" role="img" aria-label="${title} 분포">${segs}<text x="80" y="78" class="pie-n">${N}</text><text x="80" y="98" class="pie-u">건</text></svg>
+      return `<figure class="pie" data-key="${key}"><figcaption><span class="pie-t">${title}</span><span class="pie-s">${sub}</span><span class="pie-b">${unit || `${N}건 기준`}</span></figcaption>
+        <div class="pie-body"><svg viewBox="0 0 160 160" role="img" aria-label="${title} 분포">${segs}<text x="80" y="78" class="pie-n">${N}</text><text x="80" y="98" class="pie-u">${unit ? "건 사용" : "건"}</text></svg>
         <ul class="pie-legend">${leg}</ul></div></figure>`;
     };
-    dist.innerHTML = block("CATEGORY", "field", tally(fieldOf)) + block("AREA", "area", tally(p => p.area));
+    const hasC = POPUPS.some(p => (p.contents || []).length), hasG = POPUPS.some(p => (p.goodsTypes || []).length);
+    const uses = k => `팝업 ${POPUPS.length}곳 · 중복 사용 포함`;
+    dist.innerHTML = `<div class="dist-head"><p class="dist-k">THIS WEEK IN DATA</p><h2>한눈에 보는 이번 주 팝업</h2><p class="dist-d">조각이나 항목을 누르면 아래 리스트가 해당 조건으로 걸러집니다.</p></div><div class="dist-grid">` +
+      block("CATEGORY", "분야", "field", tally(fieldOf)) + block("AREA", "지역", "area", tally(p => p.area)) +
+      (hasC ? block("CONTENTS", "사용된 컨텐츠", "contents", tally(p => p.contents || [], 7), uses()) : "") +
+      (hasG ? block("GOODS", "사용된 굿즈·리워드", "goods", tally(p => p.goodsTypes || [], 7), uses()) : "") + `</div>`;
     const hl = (fig, i) => fig.querySelectorAll("[data-i]").forEach(el => el.classList.toggle("dim", i !== null && el.dataset.i !== i));
     dist.addEventListener("mouseover", e => { const t = e.target.closest("[data-i]"); if (t) hl(t.closest(".pie"), t.dataset.i); });
     dist.addEventListener("mouseout", e => { const t = e.target.closest("[data-i]"); if (t) hl(t.closest(".pie"), null); });

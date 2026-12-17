@@ -91,7 +91,12 @@ def main(slug, label, period, basis="팝가 조회수 TOP 30"):
     allp = [p for p in load(ap, []) if p["week"] != slug]
     allp += [{"week": slug, "label": label, "id": p["id"], "name": p["name"], "brand": p.get("brand", ""),
               "category": p.get("field") or p.get("category", ""), "forms": p.get("forms", []), "rank": p.get("rank"), "area": p.get("area", ""), "venue": p.get("venue", ""),
-              "open": p.get("open"), "end": p.get("end")} for p in pops]
+              "open": p.get("open"), "end": p.get("end"),
+              # 컨텐츠·굿즈 유형과 구체 항목: 다음 회차의 '새로운 시도' 판단 기준(누적 DB)
+              "contents": p.get("contents", []), "goodsTypes": p.get("goodsTypes", []),
+              "zones": [z[0] for z in (p.get("deep") or {}).get("zones", [])],
+              "goods": [re.sub(r"<[^>]+>", "", g) for g in (p.get("deep") or {}).get("goods", [])],
+              "novel": [n["t"] for n in p.get("novel", [])]} for p in pops]
     allp.sort(key=lambda p: (p["week"], p.get("open") or ""), reverse=True)
     wr(ap, json.dumps(allp, ensure_ascii=False, indent=1))
 
