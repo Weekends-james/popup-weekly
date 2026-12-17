@@ -486,3 +486,20 @@
     .arc-results li a { grid-template-columns: 1fr; gap: 2px; }
     .week-nav a, .week-nav span.cur { height: 32px; padding: 0 12px; }
   }
+  /* Devices cumulative */
+  .dev-sum { font-weight: 500; font-size: 13px; color: var(--n-500); margin-left: 6px; }
+  .dev-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+  .dev-group { border: 1px solid var(--n-100); border-radius: 12px; padding: 18px 20px; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
+  .dev-group:hover { transform: translateY(-3px); box-shadow: 0 16px 32px -20px rgba(0,0,0,.25); }
+  .dev-group h4 { margin: 0 0 12px; font-size: 17px; display: flex; justify-content: space-between; align-items: baseline; }
+  .dev-group h4 b { font-family: var(--ff-mont); color: var(--orange); font-size: 22px; }
+  .dev-group h4 b small { font-family: var(--ff-pret); font-size: 12px; color: var(--n-500); margin-left: 2px; }
+  .dev-group ul { list-style: none; padding: 0; margin: 0; }
+  .dev-group li { padding: 9px 0; border-top: 1px solid var(--n-100); font-size: 14px; line-height: 1.5; }
+  .dev-group li .wk { font-size: 12px; color: var(--n-500); margin-right: 6px; }
+  .dev-group li a.pp { color: var(--n-800); font-weight: 700; text-decoration: none; }
+  .dev-group li a.pp:hover { color: var(--orange); }
+  .dev-group li .dv { display: block; color: var(--n-600); font-size: 13px; }
+  .dev-group li .vd { display: inline-block; margin-top: 3px; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--n-50); color: var(--n-500); }
+  .dev-group li .vd.ok { background: var(--orange-l); color: var(--orange); }
+  .dev-group li .vd a { color: inherit; }

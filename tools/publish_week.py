@@ -7,12 +7,31 @@ Usage (run from the repo root):
 What it does
 1. Sets `const SLUG = "<slug>";` in index.html (the latest report).
 2. Copies index.html to <slug>.html (permanent page for that week).
-3. Updates data/weeks.json, data/popups-all.json and data/venues.json
-   from the POPUPS / VENUES arrays inside index.html.
+3. Updates data/weeks.json, data/popups-all.json, data/venues.json and
+   data/devices.json from the POPUPS / VENUES arrays inside index.html.
 4. Bumps the ?v= query on assets/app.css and assets/app.js in both pages.
 Re-running for the same slug replaces that week's entries (no duplicates).
 """
 import io, json, os, re, sys, datetime
+
+DEVICE_TYPES = [  # (pattern, type) first match wins; edit to add new kinds
+    (r"포토카드", "포토카드 출력기"),
+    (r"포토 ?부스|포토이즘|인생네컷|셀프 ?사진", "포토부스"),
+    (r"가챠|캡슐", "가챠·캡슐"),
+    (r"XR|LED|미디어 ?월|프로젝션", "XR·LED·미디어"),
+    (r"룰렛|랜덤픽|추첨|뽑기", "룰렛·경품 추첨"),
+    (r"게임|노트북|주사위|농구|VR", "게임 체험"),
+    (r"키오스크", "키오스크"),
+    (r"아크릴|등신대|조형물|트리|슬라이딩|구조물", "조형·연출 제작물"),
+]
+
+
+def dev_type(name):
+    for pat, t in DEVICE_TYPES:
+        if re.search(pat, name, re.I):
+            return t
+    return "기타"
+
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -89,6 +108,16 @@ def main(slug, label, period):
     vlist = [v for v in vall.values() if v["reps"]]
     vlist.sort(key=lambda v: (max(r["week"] for r in v["reps"]), len(v["reps"])), reverse=True)
     wr(vp, json.dumps(vlist, ensure_ascii=False, indent=1))
+    dp = os.path.join(ROOT, "data", "devices.json")
+    rows = [r for r in load(dp, []) if r["week"] != slug]
+    for p in pops:
+        for d in p.get("devices") or []:
+            d = list(d) + [""] * (5 - len(d))
+            rows.append({"week": slug, "label": label, "id": p["id"], "popup": p["name"], "type": dev_type(d[0]),
+                         "device": d[0], "use": d[1], "vendor": d[2], "url": d[3], "note": d[4],
+                         "confirmed": bool(d[2]) and not d[2].startswith("미공개")})
+    rows.sort(key=lambda r: r["week"], reverse=True)
+    wr(dp, json.dumps(rows, ensure_ascii=False, indent=1))
     print("published", slug, label, "| popups", len(pops), "| weeks", len(weeks), "| venues", len(vlist))
 
 

@@ -354,5 +354,24 @@ $("#devTable").addEventListener("click", e => { const a = e.target.closest("[dat
     if (b.dataset.mode === "all") { if (!VALL) VALL = (await getJSON("data/venues.json")) || []; renderAllVenues(); }
     else { buildVenues(); if (window.motionRefresh) motionRefresh(); }
   });
+  // devices: this week / cumulative
+  let DALL = null;
+  const TYPE_ORDER = ["포토카드 출력기", "포토부스", "가챠·캡슐", "XR·LED·미디어", "룰렛·경품 추첨", "게임 체험", "키오스크", "조형·연출 제작물", "기타"];
+  const renderAllDevices = () => {
+    const rows = DALL || [], g = {};
+    rows.forEach(r => (g[r.type] = g[r.type] || []).push(r));
+    const types = Object.keys(g).sort((a, b) => g[b].length - g[a].length || TYPE_ORDER.indexOf(a) - TYPE_ORDER.indexOf(b));
+    const nOk = rows.filter(r => r.confirmed).length;
+    $("#devSum").textContent = `${rows.length}건 · 업체 확인 ${nOk}건 · ${new Set(rows.map(r => r.week)).size}개 회차`;
+    $("#devGroups").innerHTML = types.map(t => `<div class="dev-group"><h4>${esc(t)}<b>${g[t].length}<small>건</small></b></h4><ul>${g[t].map(r =>
+      `<li><span class="wk">${esc(r.label)}</span><a class="pp" href="${link(r.week, r.id)}">${esc(r.popup)}</a><span class="dv">${esc(r.device)} · ${esc(r.use)}</span><span class="vd${r.confirmed ? " ok" : ""}">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.vendor)} ↗</a>` : esc(r.vendor || "미공개")}</span></li>`).join("")}</ul></div>`).join("") || '<p class="arc-empty">누적된 기기 정보가 없습니다.</p>';
+  };
+  $("#devMode").addEventListener("click", async e => {
+    const b = e.target.closest("button[data-mode]"); if (!b) return;
+    document.querySelectorAll("#devMode button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    const all = b.dataset.mode === "all";
+    $("#devWeek").hidden = all; $("#devAll").hidden = !all;
+    if (all) { if (!WEEKS) WEEKS = await getJSON("data/weeks.json"); if (!DALL) DALL = (await getJSON("data/devices.json")) || []; renderAllDevices(); }
+  });
   if (location.hash === "#archive") buildArchive();
 })();
