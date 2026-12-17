@@ -4301,7 +4301,6 @@ function showView() {
 }
 window.addEventListener("hashchange", showView); showView();
 $("#devTable").addEventListener("click", e => { const a = e.target.closest("[data-open]"); if (!a) return; e.preventDefault(); history.pushState(null, "", "#report"); showView(); state.cat = "all"; state.q = ""; $("#q").value = ""; render(); openItem(a.dataset.open, true); });
-openItem("slamdunk", false);
 </script>
 </body>
 </html>
