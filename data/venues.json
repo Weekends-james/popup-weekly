@@ -293,5 +293,122 @@
     "name": "코드기아스 시리즈 20주년 기념 팝업"
    }
   ]
+ },
+ {
+  "key": "uiwang",
+  "name": "롯데프리미엄아울렛 의왕점 GF 광장",
+  "ids": [
+   "bread"
+  ],
+  "region": "경기 의왕",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "롯데쇼핑",
+  "opSrc": [
+   "롯데프리미엄아울렛 의왕점",
+   "https://www.lotteshopping.com/store/main?cstrCd=0406"
+  ],
+  "rent": "아울렛 직접 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "넘버블록스 팝업",
+    "2026.10",
+    "https://blog.naver.com/PostView.naver?blogId=moongseo&logNo=224435392123"
+   ],
+   [
+    "월드콘 40주년 팝업 (GF 스타벅스 앞)",
+    "2026.11",
+    "https://www.instagram.com/p/De4CbHxGLWZ/"
+   ]
+  ],
+  "note": "키즈·가족 대상 팝업이 자주 열립니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "bread",
+    "name": "브레드이발소 크리스마스 베이커리 타운 (XR 체험존)"
+   }
+  ]
+ },
+ {
+  "key": "dopamine",
+  "name": "도파민스테이션 (더 팝업 존)",
+  "ids": [
+   "fogland"
+  ],
+  "region": "용산 아이파크몰 리빙파크 3F",
+  "size": "메인 84평 / 확장 시 최대 130평",
+  "sizeSrc": [
+   "팝업코리아 공간 정보",
+   "https://www.popupkorea.co.kr/space/734"
+  ],
+  "op": "HDC아이파크몰",
+  "opSrc": [
+   "나무위키 도파민 스테이션",
+   "https://namu.wiki/w/%EB%8F%84%ED%8C%8C%EB%AF%BC%20%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98"
+  ],
+  "rent": "팝업코리아에 대관 매물로 등록 (중개)",
+  "past": [
+   [
+    "이치란라멘 팝업",
+    "2026.10.29~11.12",
+    "https://popga.co.kr/content/magazine/532"
+   ],
+   [
+    "화산귀환 팝업",
+    "2026.11",
+    "https://popga.co.kr/content/magazine/532"
+   ],
+   [
+    "향기로운 꽃은 늠름하게 핀다 팝업 (동시 운영)",
+    "2026.12.02~12.27",
+    "https://popga.co.kr/popup/18016"
+   ]
+  ],
+  "note": "2023년 9월 리빙파크 3층 전자상가를 이벤트홀로 바꿨고, 2025년 6월 '더 팝업' 공간을 열었습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "fogland",
+    "name": "WELCOME TO FOG LAND (포그랜드)"
+   }
+  ]
+ },
+ {
+  "key": "millennium",
+  "name": "스타필드 코엑스몰 B1 메가박스 앞 (밀레니엄 광장 추정)",
+  "ids": [
+   "lenovo"
+  ],
+  "region": "삼성 코엑스몰 B1",
+  "size": "A구역 10×4m (약 12평) · B구역 15×4m (약 18평), 높이 3m",
+  "sizeSrc": [
+   "코엑스 밀레니엄 광장 안내",
+   "https://www.coex.co.kr/en/plan-an-event/square/millennium/"
+  ],
+  "op": "코엑스 (공간 대관)",
+  "opSrc": [
+   "코엑스 밀레니엄 광장 안내",
+   "https://www.coex.co.kr/en/plan-an-event/square/millennium/"
+  ],
+  "rent": "코엑스 대표 1661-9001 · 공식 안내 기준 1일 850만 원 (VAT 별도, 평일·주말 동일)",
+  "past": [
+   [
+    "하츄핑 포토타임",
+    "2026.07.31~08.30",
+    "https://popga.co.kr/popup/8263"
+   ]
+  ],
+  "note": "팝업 위치가 밀레니엄 광장 프로모션 구역과 같은지는 확인이 필요합니다. 구조물 높이는 최대 3.5m이고 사전 협의가 필요합니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "lenovo",
+    "name": "레노버 × AMD 코엑스 팝업스토어"
+   }
+  ]
  }
 ]
