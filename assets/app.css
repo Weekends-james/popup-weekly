@@ -503,3 +503,8 @@
   .dev-group li .vd { display: inline-block; margin-top: 3px; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--n-50); color: var(--n-500); }
   .dev-group li .vd.ok { background: var(--orange-l); color: var(--orange); }
   .dev-group li .vd a { color: inherit; }
+  /* TOP 30 */
+  .thumb .w .rk { display: inline-block; margin-right: 8px; padding: 1px 7px; border-radius: 4px; background: var(--n-900); color: var(--white); font-size: 12px; letter-spacing: 0; }
+  .item.is-ip .thumb .w .rk { background: var(--white); color: var(--orange); }
+  .one-line { margin: 8px 0 0; font-size: 14px; color: var(--n-600); line-height: 1.55; }
+  .one-line.big { font-size: 15px; color: var(--n-800); margin: 0 0 18px; }

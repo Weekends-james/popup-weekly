@@ -1,5 +1,10 @@
 const WEEK = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
-const state = { cat: "all", q: "", sort: "open" };
+const state = { cat: "all", form: "all", q: "", sort: "open" };
+const fieldOf = p => p.field || p.category;
+const formsOf = p => p.forms || [];
+const HAS_RANK = POPUPS.some(p => p.rank);
+const FORM_ORDER = ["체험형", "전시형", "스토어형", "야외"];
+const num = n => Number(n || 0).toLocaleString("ko-KR");
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
 const fmt = d => d ? d.slice(5).replace("-", ".") : "미정";
@@ -7,27 +12,45 @@ const icPlus = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strok
 const icOut = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9 9 3M4 3h5v5"/></svg>';
 
 function buildChips() {
-  const cats = [...new Set(POPUPS.map(p => p.category))];
+  const cnt = {}; POPUPS.forEach(p => { const f = fieldOf(p); cnt[f] = (cnt[f] || 0) + 1; });
+  const cats = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]);
+  const hasIp = POPUPS.some(p => p.ip);
   const defs = [
     { key: "all", label: "전체", n: POPUPS.length },
-    { key: "ip", label: "IP 전체", n: POPUPS.filter(p => p.ip).length, ip: true },
-    ...cats.map(c => ({ key: c, label: c, n: POPUPS.filter(p => p.category === c).length }))
+    ...(hasIp ? [{ key: "ip", label: "IP 전체", n: POPUPS.filter(p => p.ip).length, ip: true }] : []),
+    ...cats.map(c => ({ key: c, label: c, n: cnt[c] }))
   ];
   $("#chips").innerHTML = defs.map(d =>
     `<button class="chip${d.ip ? " ip" : ""}" data-cat="${esc(d.key)}" aria-pressed="${d.key === state.cat}">${esc(d.label)} <span class="cnt">${d.n}</span></button>`
   ).join("");
+  const fc = $("#formChips");
+  if (fc) {
+    const forms = FORM_ORDER.filter(f => POPUPS.some(p => formsOf(p).includes(f)));
+    $("#formRow").hidden = !forms.length;
+    fc.innerHTML = [{ key: "all", label: "전체", n: POPUPS.length }, ...forms.map(f => ({ key: f, label: f, n: POPUPS.filter(p => formsOf(p).includes(f)).length }))]
+      .map(d => `<button class="chip" data-form="${esc(d.key)}" aria-pressed="${d.key === state.form}">${esc(d.label)} <span class="cnt">${d.n}</span></button>`).join("");
+  }
+  const sel = $("#sort");
+  if (HAS_RANK && sel && !sel.querySelector('option[value="rank"]')) {
+    sel.insertAdjacentHTML("afterbegin", '<option value="rank">인기순 (팝가 조회수)</option>');
+    sel.value = "rank"; state.sort = "rank";
+  }
+  const ipOpt = sel && sel.querySelector('option[value="ip"]');
+  if (ipOpt && !hasIp) ipOpt.remove();
 }
 
 function matches(p) {
   if (state.cat === "ip" && !p.ip) return false;
-  if (state.cat !== "all" && state.cat !== "ip" && p.category !== state.cat) return false;
+  if (state.cat !== "all" && state.cat !== "ip" && fieldOf(p) !== state.cat) return false;
+  if (state.form !== "all" && !formsOf(p).includes(state.form)) return false;
   if (!state.q) return true;
-  const hay = [p.name, p.brand, p.category, p.area, p.venue].join(" ").toLowerCase();
+  const hay = [p.name, p.brand, p.category, fieldOf(p), ...formsOf(p), p.area, p.venue].join(" ").toLowerCase();
   return state.q.toLowerCase().split(/\s+/).every(t => hay.includes(t));
 }
 
 function sorted(arr) {
   const a = [...arr];
+  if (state.sort === "rank") a.sort((x, y) => (x.rank || 999) - (y.rank || 999));
   if (state.sort === "open") a.sort((x, y) => x.open.localeCompare(y.open));
   if (state.sort === "end") a.sort((x, y) => (x.end || "9999").localeCompare(y.end || "9999"));
   if (state.sort === "ip") a.sort((x, y) => (y.ip - x.ip) || x.open.localeCompare(y.open));
@@ -87,7 +110,7 @@ function buildVenues() {
 function detailHTML(p) {
   const facts = `<dl class="facts">${p.facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`;
   const links = `<div class="links">${p.sources.map(([l, u]) => `<a class="btn-pill" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} ${icOut}</a>`).join("")}</div>`;
-  if (!p.deep) return facts + (venOf(p).length ? `<h4 class="sns-h">대관 공간</h4>${venueHTML(p)}` : "") + links;
+  if (!p.deep) return facts + (p.oneLine ? `<p class="one-line big">${esc(p.oneLine)}</p>` : "") + (venOf(p).length ? `<h4 class="sns-h">대관 공간</h4>${venueHTML(p)}` : "") + links;
   const d = p.deep, ph = p.photos || {};
   const tabs = [
     ["zones", "공간·체험 콘텐츠", ...d.tags.zones],
@@ -116,17 +139,18 @@ function render() {
   const list = sorted(POPUPS.filter(matches));
   $("#list").innerHTML = list.map((p, i) => {
     const od = new Date(p.open + "T00:00:00");
-    return `<li class="item${p.ip ? " is-ip" : ""}" id="item-${p.id}">
+    return `<li class="item${p.ip || (HAS_RANK && p.deep) ? " is-ip" : ""}" id="item-${p.id}">
       <button class="item-row" aria-expanded="false" aria-controls="detail-${p.id}">
         <div class="thumb${p.cover ? " has-img" : ""}" aria-hidden="true">
           ${p.cover ? imgTag(p.cover.src, p.name, p.cover.fallback) : ""}
-          <div class="w">OPEN · ${WEEK[od.getDay()]}</div>
+          <div class="w">${p.rank ? `<span class="rk">#${p.rank}</span>` : ""}OPEN · ${WEEK[od.getDay()]}</div>
           <div class="d">${fmt(p.open)}<span>– ${fmt(p.end)}</span></div>
         </div>
         <div>
-          <div class="item-cat">${p.ip ? '<span class="pill ip">IP</span>' : ""}${p.deep ? '<span class="pill">심층분석</span>' : ""}<span>${esc(p.category)}</span></div>
+          <div class="item-cat">${p.ip ? '<span class="pill ip">IP</span>' : ""}${p.deep ? '<span class="pill">심층분석</span>' : ""}<span>${esc(fieldOf(p))}</span>${formsOf(p).map(f => `<span class="pill line">${esc(f)}</span>`).join("")}</div>
           <div class="item-title">${esc(p.name)}</div>
-          <div class="item-meta"><span>${esc(p.brand)}</span><span>${esc(p.venue)}</span><span>${esc(p.reserve)}</span></div>
+          <div class="item-meta"><span>${esc(p.brand)}</span><span>${esc(p.venue)}</span>${p.reserve ? `<span>${esc(p.reserve)}</span>` : ""}${p.views ? `<span>팝가 조회 ${num(p.views)}</span>` : ""}</div>
+          ${p.oneLine ? `<p class="one-line">${esc(p.oneLine)}</p>` : ""}
           ${(() => { const a = allPhotos(p); return a.length ? `<div class="strip">${a.slice(0, 5).map(x => imgTag(x.src, "", x.fb)).join("")}${a.length > 5 ? `<span class="more">+${a.length - 5}</span>` : ""}</div>` : ""; })()}
         </div>
         <span class="toggle" aria-hidden="true">${icPlus}</span>
@@ -137,7 +161,8 @@ function render() {
   $("#empty").style.display = list.length ? "none" : "block";
   const catLabel = state.cat === "all" ? "전체" : state.cat === "ip" ? "IP 전체" : state.cat;
   $("#resultInfo").innerHTML = `${esc(catLabel)}${state.q ? ` · "${esc(state.q)}"` : ""} <b>${list.length}</b>건`;
-  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.cat === state.cat));
+  document.querySelectorAll("#chips .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.cat === state.cat));
+  document.querySelectorAll("#formChips .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.form === state.form));
 }
 
 function openItem(id, scroll) {
@@ -149,6 +174,10 @@ function openItem(id, scroll) {
 }
 
 /* events */
+$("#formChips") && $("#formChips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  state.form = b.dataset.form; render();
+});
 $("#chips").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
   state.cat = b.dataset.cat; render();
@@ -195,8 +224,12 @@ document.querySelectorAll(".acc-head").forEach(h => h.addEventListener("click", 
 document.querySelectorAll(".kpi").forEach(k => k.addEventListener("click", () => {
   const j = k.dataset.jump;
   if (j === "devices") { location.hash = "#devices"; return; }
+  if (j.startsWith("form:") || j.startsWith("field:")) {
+    const [k, v] = j.split(":"); state.cat = k === "field" ? v : "all"; state.form = k === "form" ? v : "all";
+    state.q = ""; $("#q").value = ""; render(); $("#popups").scrollIntoView({ behavior: "smooth" }); return;
+  }
   if (j === "sf") { state.cat = "스타필드"; state.q = ""; render(); $("#popups").scrollIntoView({ behavior: "smooth" }); return; }
-  state.cat = j === "ip" ? "ip" : "all"; state.q = ""; $("#q").value = ""; $("#searchBox").classList.remove("has-value");
+  state.cat = j === "ip" ? "ip" : "all"; state.form = "all"; state.q = ""; $("#q").value = ""; $("#searchBox").classList.remove("has-value");
   render();
   if (j === "deep") { const d = POPUPS.find(p => p.deep); if (d) openItem(d.id, true); return; }
   $("#popups").scrollIntoView({ behavior: "smooth" });
@@ -329,7 +362,7 @@ $("#devTable").addEventListener("click", e => { const a = e.target.closest("[dat
     if (!WEEKS) { $("#arcInfo").textContent = "회차 목록을 불러오지 못했습니다."; return; }
     $("#arcGrid").innerHTML = WEEKS.map((w, i) => `<a class="arc-card" href="${pageOf(w)}">
       <div class="arc-cover"${w.cover ? ` style="background-image:url('${esc(w.cover)}')"` : ""}><b>${esc(w.label)}</b>${i === 0 ? '<span class="new">LATEST</span>' : ""}</div>
-      <div class="arc-body"><div class="pd">${esc(w.period)}</div><div class="cnt">${w.count}<small>건</small></div>
+      <div class="arc-body"><div class="pd">${esc(w.period)}${w.basis ? ` · ${esc(w.basis)}` : ""}</div><div class="cnt">${w.count}<small>건</small></div>
       <ul>${(w.top || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></a>`).join("");
     $("#arcInfo").textContent = `총 ${WEEKS.length}개 회차 · ${WEEKS.reduce((n, w) => n + w.count, 0)}건`;
     if (!ALL) ALL = (await getJSON("data/popups-all.json")) || [];

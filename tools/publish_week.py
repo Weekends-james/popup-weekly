@@ -2,7 +2,7 @@
 """Weekly archive publisher for Pop-up Weekly.
 
 Usage (run from the repo root):
-    python tools/publish_week.py 2026-12-w3 "12월 3주차" "2026.12.14-12.20"
+    python tools/publish_week.py 2026-12-w3 "12월 3주차" "2026.12.14-12.20" ["팝가 조회수 TOP 30"]
 
 What it does
 1. Sets `const SLUG = "<slug>";` in index.html (the latest report).
@@ -66,7 +66,7 @@ def arr(s, name):
         k += 1
 
 
-def main(slug, label, period):
+def main(slug, label, period, basis="팝가 조회수 TOP 30"):
     assert re.fullmatch(r"\d{4}-\d{2}-w\d", slug), "slug 형식: 2026-12-w3"
     idx = os.path.join(ROOT, "index.html")
     s = rd(idx)
@@ -78,19 +78,19 @@ def main(slug, label, period):
     wr(os.path.join(ROOT, slug + ".html"), s)
 
     pops, vens = arr(s, "POPUPS"), arr(s, "VENUES")
-    cover = next((p["cover"]["src"] for p in pops if p.get("cover") and p["cover"].get("src", "").startswith("http")), "")
+    cover = next((p["cover"]["src"] for p in sorted(pops, key=lambda p: p.get("rank") or 999) if p.get("cover") and p["cover"].get("src", "").startswith("http")), "")
 
     wp = os.path.join(ROOT, "data", "weeks.json")
     weeks = [w for w in load(wp, []) if w["slug"] != slug]
     weeks.append({"slug": slug, "label": label, "period": period, "count": len(pops),
-                  "top": [p["name"] for p in pops[:3]], "cover": cover})
+                  "top": [p["name"] for p in sorted(pops, key=lambda p: p.get("rank") or 999)[:3]], "cover": cover, "basis": basis})
     weeks.sort(key=lambda w: w["slug"], reverse=True)
     wr(wp, json.dumps(weeks, ensure_ascii=False, indent=1))
 
     ap = os.path.join(ROOT, "data", "popups-all.json")
     allp = [p for p in load(ap, []) if p["week"] != slug]
     allp += [{"week": slug, "label": label, "id": p["id"], "name": p["name"], "brand": p.get("brand", ""),
-              "category": p.get("category", ""), "area": p.get("area", ""), "venue": p.get("venue", ""),
+              "category": p.get("field") or p.get("category", ""), "forms": p.get("forms", []), "rank": p.get("rank"), "area": p.get("area", ""), "venue": p.get("venue", ""),
               "open": p.get("open"), "end": p.get("end")} for p in pops]
     allp.sort(key=lambda p: (p["week"], p.get("open") or ""), reverse=True)
     wr(ap, json.dumps(allp, ensure_ascii=False, indent=1))
@@ -122,4 +122,4 @@ def main(slug, label, period):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
