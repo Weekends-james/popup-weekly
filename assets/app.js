@@ -160,7 +160,7 @@ function render() {
   }).join("");
   $("#empty").style.display = list.length ? "none" : "block";
   const catLabel = state.cat === "all" ? "전체" : state.cat === "ip" ? "IP 전체" : state.cat;
-  $("#resultInfo").innerHTML = `${esc(catLabel)}${state.q ? ` · "${esc(state.q)}"` : ""} <b>${list.length}</b>건`;
+  $("#resultInfo").innerHTML = `${esc(catLabel)}${state.form !== "all" ? ` · ${esc(state.form)}` : ""}${state.q ? ` · "${esc(state.q)}"` : ""} <b>${list.length}</b>건`;
   document.querySelectorAll("#chips .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.cat === state.cat));
   document.querySelectorAll("#formChips .chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.form === state.form));
 }
@@ -180,7 +180,7 @@ $("#formChips") && $("#formChips").addEventListener("click", e => {
 });
 $("#chips").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
-  state.cat = b.dataset.cat; render();
+  state.cat = b.dataset.cat; state.form = "all"; render();
 });
 let t;
 $("#q").addEventListener("input", e => {
@@ -318,6 +318,50 @@ $("#devTable").addEventListener("click", e => { const a = e.target.closest("[dat
     });
   };
   new MutationObserver(() => motionRefresh()).observe($("#list"), { childList: true });
+  // distribution donuts (field · area)
+  const dist = $("#dist");
+  if (dist && POPUPS.length) {
+    const PAL = ["#FF671D", "#257DE0", "#00B894", "#F2A600", "#EE7FAC"], OTHER = "#A5A5A5";
+    const tally = (fn) => {
+      const m = {}; POPUPS.forEach(p => { const k = fn(p) || "미확인"; m[k] = (m[k] || 0) + 1; });
+      let arr = Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko"));
+      // 2건 이상만 따로 보여주고(최대 5개), 나머지 1건짜리는 '기타'로 묶어 임의 선택을 피한다
+      let keep = arr.filter(x => x[1] >= 2).slice(0, 5); if (!keep.length) keep = arr.slice(0, 5);
+      const rest = arr.filter(x => !keep.includes(x));
+      if (rest.length > 1) arr = keep.concat([["기타", rest.reduce((n, x) => n + x[1], 0), rest.map(x => x[0])]]);
+      return arr.map(([k, n, more], i) => ({ k, n, more, c: k === "기타" ? OTHER : PAL[i] }));
+    };
+    const N = POPUPS.length, R = 70, r = 46, C = 80;
+    const pt = (a, rad) => [C + rad * Math.sin(a), C - rad * Math.cos(a)];
+    const arc = (a0, a1) => {
+      if (a1 - a0 >= Math.PI * 2 - 1e-6) a1 = a0 + Math.PI * 2 - 1e-4;
+      const L = a1 - a0 > Math.PI ? 1 : 0, [x0, y0] = pt(a0, R), [x1, y1] = pt(a1, R), [x2, y2] = pt(a1, r), [x3, y3] = pt(a0, r);
+      return `M${x0.toFixed(2)} ${y0.toFixed(2)}A${R} ${R} 0 ${L} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}L${x2.toFixed(2)} ${y2.toFixed(2)}A${r} ${r} 0 ${L} 0 ${x3.toFixed(2)} ${y3.toFixed(2)}Z`;
+    };
+    const block = (title, key, arr) => {
+      let a = 0;
+      const segs = arr.map((d, i) => { const a0 = a; a += d.n / N * Math.PI * 2;
+        const tip = d.more ? `${d.k} ${d.n}건 (${d.more.join(", ")})` : `${d.k} ${d.n}건 · ${Math.round(d.n / N * 100)}%`;
+        return `<path class="pie-seg" d="${arc(a0, a)}" fill="${d.c}" data-k="${key}" data-v="${esc(d.k)}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(tip)}"><title>${esc(tip)}</title></path>`; }).join("");
+      const leg = arr.map((d, i) => `<li><button data-k="${key}" data-v="${esc(d.k)}" data-i="${i}"${d.more ? ` title="${esc(d.more.join(", "))}"` : ""}><i style="background:${d.c}"></i><span class="lg-k">${esc(d.k)}</span><b>${d.n}</b><span class="lg-p">${Math.round(d.n / N * 100)}%</span></button>${d.more ? `<p class="lg-more">${esc(d.more.join(" · "))}</p>` : ""}</li>`).join("");
+      return `<figure class="pie" data-key="${key}"><figcaption>${title}<span>${N}건 기준</span></figcaption>
+        <div class="pie-body"><svg viewBox="0 0 160 160" role="img" aria-label="${title} 분포">${segs}<text x="80" y="78" class="pie-n">${N}</text><text x="80" y="98" class="pie-u">건</text></svg>
+        <ul class="pie-legend">${leg}</ul></div></figure>`;
+    };
+    dist.innerHTML = block("CATEGORY", "field", tally(fieldOf)) + block("AREA", "area", tally(p => p.area));
+    const hl = (fig, i) => fig.querySelectorAll("[data-i]").forEach(el => el.classList.toggle("dim", i !== null && el.dataset.i !== i));
+    dist.addEventListener("mouseover", e => { const t = e.target.closest("[data-i]"); if (t) hl(t.closest(".pie"), t.dataset.i); });
+    dist.addEventListener("mouseout", e => { const t = e.target.closest("[data-i]"); if (t) hl(t.closest(".pie"), null); });
+    const go = t => {
+      if (!t || t.dataset.v === "기타") return;
+      state.form = "all";
+      if (t.dataset.k === "field") { state.cat = t.dataset.v; state.q = ""; $("#q").value = ""; $("#searchBox").classList.remove("has-value"); }
+      else { state.cat = "all"; state.q = t.dataset.v; $("#q").value = t.dataset.v; $("#searchBox").classList.add("has-value"); }
+      render(); document.getElementById("popups").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+    };
+    dist.addEventListener("click", e => go(e.target.closest("[data-k]")));
+    dist.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { const t = e.target.closest("path[data-k]"); if (t) { e.preventDefault(); go(t); } } });
+  }
   motionRefresh();
   // scroll progress
   const bar = $("#progress");
