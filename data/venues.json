@@ -1,0 +1,713 @@
+[
+ {
+  "key": "daewon",
+  "name": "대원뮤지엄 (팝콘D스퀘어)",
+  "ids": [
+   "slamdunk"
+  ],
+  "region": "용산 아이파크몰 테마파크 6F",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "대원미디어 (팝콘D스퀘어 전시관)",
+  "opSrc": [
+   "팝콘D스퀘어 오시는 길",
+   "http://www.popcond.com/index.php?p=location"
+  ],
+  "rent": "대원미디어 자체 전시관. 외부 대관 창구 미확인 · 대표번호 02-6373-3365",
+  "past": [
+   [
+    "도라에몽 팝업스토어",
+    "2023.05~",
+    "https://m.blog.naver.com/mj7258/223104035298"
+   ],
+   [
+    "스폰지밥의 우당탕탕 시간여행전",
+    "시기 미확인",
+    "https://m.blog.naver.com/PostView.naver?blogId=nike910630&logNo=223184739095"
+   ],
+   [
+    "케로로 전시 · 별의 커비 30주년 팝업",
+    "시기 미확인",
+    "https://www.facebook.com/daewonmuseum/"
+   ]
+  ],
+  "note": "",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "slamdunk",
+    "name": "슬램덩크 디 오리진 팝업"
+   }
+  ]
+ },
+ {
+  "key": "dopamine",
+  "name": "도파민스테이션 (더 팝업 존)",
+  "ids": [
+   "fogland"
+  ],
+  "region": "용산 아이파크몰 리빙파크 3F",
+  "size": "메인 84평 / 확장 시 최대 130평",
+  "sizeSrc": [
+   "팝업코리아 공간 정보",
+   "https://www.popupkorea.co.kr/space/734"
+  ],
+  "op": "HDC아이파크몰",
+  "opSrc": [
+   "나무위키 도파민 스테이션",
+   "https://namu.wiki/w/%EB%8F%84%ED%8C%8C%EB%AF%BC%20%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98"
+  ],
+  "rent": "팝업코리아에 대관 매물로 등록 (중개)",
+  "past": [
+   [
+    "이치란라멘 팝업",
+    "2026.10.29~11.12",
+    "https://popga.co.kr/content/magazine/532"
+   ],
+   [
+    "화산귀환 팝업",
+    "2026.11",
+    "https://popga.co.kr/content/magazine/532"
+   ],
+   [
+    "향기로운 꽃은 늠름하게 핀다 팝업 (동시 운영)",
+    "2026.12.02~12.27",
+    "https://popga.co.kr/popup/18016"
+   ]
+  ],
+  "note": "2023년 9월 리빙파크 3층 전자상가를 이벤트홀로 바꿨고, 2025년 6월 '더 팝업' 공간을 열었습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "fogland",
+    "name": "WELCOME TO FOG LAND (포그랜드)"
+   }
+  ]
+ },
+ {
+  "key": "thecorner",
+  "name": "더 코너 (The CORNER)",
+  "ids": [
+   "metalcardbot"
+  ],
+  "region": "용산 아이파크몰 더 센터 6F",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "HDC아이파크몰",
+  "opSrc": [
+   "아이파크몰 공식 페이스북",
+   "https://www.facebook.com/IPARKmall/posts/-%EC%9E%A5%EC%86%8C-%EB%8D%94%EC%84%BC%ED%84%B0-6"
+  ],
+  "rent": "아이파크몰 직접 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "짱구는 못말려 팝업스토어",
+    "2023.02.17~02.28",
+    "https://m.blog.naver.com/yipi1000/223019536332"
+   ],
+   [
+    "우알롱 7주년 디자인실",
+    "2024.11.01~11.14",
+    "https://www.facebook.com/IPARKmall/posts/-%EC%9E%A5%EC%86%8C-%EB%8D%94%EC%84%BC%ED%84%B0-6"
+   ],
+   [
+    "프로젝트 세카이 팝업",
+    "2026.05",
+    "https://popga.co.kr/content/magazine/278"
+   ]
+  ],
+  "note": "아이파크몰은 문화센터가 빠진 자리에 팝업 공간을 더 만들 계획이라고 보도됐습니다 (뉴시스, 2026.05.27).",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "metalcardbot",
+    "name": "메탈카드봇 '별바다거인기록전 ARCHIVE 1'"
+   }
+  ]
+ },
+ {
+  "key": "akhd1",
+  "name": "AK플라자 홍대 1F 팝업존",
+  "ids": [
+   "codegeass"
+  ],
+  "region": "홍대 마포구 양화로 188 · 홍대입구역 4번 출구",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "AK플라자 (애경)",
+  "opSrc": [
+   "AK플라자 홍대 인스타그램",
+   "https://www.instagram.com/akplaza_hongdae/"
+  ],
+  "rent": "백화점 직접 운영 · 팝업존 대관 창구 미확인",
+  "past": [
+   [
+    "러블리본 × 핑크퐁크 팝업",
+    "2026.05.08~05.21",
+    "https://popga.co.kr/content/magazine/335"
+   ],
+   [
+    "가정교사 히트맨 리본 20주년 팝업",
+    "2026.08.17~09.01",
+    "https://popga.co.kr/content/magazine/385"
+   ],
+   [
+    "카비시 × 달빛천사 팝업",
+    "2026.11",
+    "https://popga.co.kr/content/magazine/535"
+   ]
+  ],
+  "note": "애니·서브컬처 팝업이 2주 단위로 계속 바뀌는 자리입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "codegeass",
+    "name": "코드기아스 시리즈 20주년 기념 팝업"
+   }
+  ]
+ },
+ {
+  "key": "akhd2",
+  "name": "AK플라자 홍대 2F (POP IN AK)",
+  "ids": [
+   "sanx"
+  ],
+  "region": "홍대 마포구 양화로 188",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "AK플라자 (애경)",
+  "opSrc": [
+   "팝가 11월 홍대 팝업",
+   "https://popga.co.kr/content/magazine/535"
+  ],
+  "rent": "백화점 직접 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "연도문구 팝업",
+    "2026.06.05~08.31",
+    "https://popga.co.kr/content/magazine/335"
+   ],
+   [
+    "크런치롤 페스티벌 → AGF 2026 연계 존",
+    "2026.11",
+    "https://www.instagram.com/reel/DgPJQwlxxZM/"
+   ],
+   [
+    "일본 공식 오리지널 굿즈 팝업",
+    "2026.11",
+    "https://popga.co.kr/content/magazine/535"
+   ]
+  ],
+  "note": "",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "sanx",
+    "name": "산엑스 유니버스 팝업스토어"
+   }
+  ]
+ },
+ {
+  "key": "sfactory",
+  "name": "에스팩토리 D동",
+  "ids": [
+   "disney"
+  ],
+  "region": "성수 연무장15길 11",
+  "size": "1층 570평 (워시·글라스하우스 포함) · 3층 430평",
+  "sizeSrc": [
+   "에스팩토리 대관 안내",
+   "https://www.sfactory.co.kr/rental"
+  ],
+  "op": "에스팩토리 (직접 대관)",
+  "opSrc": [
+   "에스팩토리 대관 안내",
+   "https://www.sfactory.co.kr/rental"
+  ],
+  "rent": "공식 홈페이지 대관 페이지에서 직접 문의 · B동 팝업존(약 34평)은 쉐어잇에서도 대관",
+  "past": [
+   [
+    "유튜브 팬페스트 코리아 2026 팝업",
+    "2026.05.15~05.17",
+    "https://popga.co.kr/content/magazine/360"
+   ],
+   [
+    "쿠이료코전 & 던전밥 미궁탐색전 (D동 3층)",
+    "2026.06.20~08.30",
+    "https://popga.co.kr/content/magazine/360"
+   ]
+  ],
+  "note": "성수에서 가장 큰 행사장입니다. 단일 IP 대형 전시·팝업에 쓰입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "disney",
+    "name": "디즈니 스타라이트 빌리지"
+   }
+  ]
+ },
+ {
+  "key": "anotherpalm",
+  "name": "어나더 팜 (ANOTHER PALM)",
+  "ids": [
+   "miffy"
+  ],
+  "region": "신세계백화점 강남점 B1 스위트파크 안",
+  "size": "매장 면적 미확인 (스위트파크 전체 약 1,600평)",
+  "sizeSrc": [
+   "뉴데일리 (스위트파크 면적)",
+   "https://biz.newdaily.co.kr/site/data/html/2024/02/14/2024021400416.amp.html"
+  ],
+  "op": "신세계백화점 (상설 아트 그로서리 매장)",
+  "opSrc": [
+   "패션비즈 기사",
+   "https://fashionbiz.co.kr/article/227532"
+  ],
+  "rent": "대관 공간이 아니라 신세계 직영 상설 매장. 브랜드·IP가 입점하는 방식",
+  "past": [
+   [
+    "이야이야앤프렌즈 입점",
+    "2026.07",
+    "https://www.instagram.com/p/DaorAHkiQ42/"
+   ],
+   [
+    "이베넛 입점",
+    "2026.07",
+    "https://www.threads.com/@ebenut.official/post/Da2VU7ek6cA"
+   ]
+  ],
+  "note": "2026년 7월 10일에 열었습니다. 아트·IP·식품을 묶어 팔고, 미디어 파사드 콘텐츠가 테마별로 바뀝니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "miffy",
+    "name": "미피 뮤지엄 에디션"
+   }
+  ]
+ },
+ {
+  "key": "daejeon",
+  "name": "대전 중앙로역 지하상가",
+  "ids": [
+   "daejeonchar"
+  ],
+  "region": "대전 중구 중앙로역 지하상가",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "주최 대전정보문화산업진흥원. 부스 대관 주체 미확인",
+  "past": [],
+  "note": "공간 규모·대관 주체·이전 행사를 찾지 못했습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "daejeonchar",
+    "name": "2026 대전 핫플레이스 연계 팝업부스"
+   }
+  ]
+ },
+ {
+  "key": "samcheong",
+  "name": "삼청동 '발레앤모델AI, 이리자한복' 건물",
+  "ids": [
+   "loveactually"
+  ],
+  "region": "종로 삼청동",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인",
+  "past": [],
+  "note": "검색으로 확인되는 정보가 없습니다. 현장 확인이 필요합니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "loveactually",
+    "name": "영화 '러브 액츄얼리' 팝업스토어"
+   }
+  ]
+ },
+ {
+  "key": "millennium",
+  "name": "스타필드 코엑스몰 B1 메가박스 앞 (밀레니엄 광장 추정)",
+  "ids": [
+   "lenovo"
+  ],
+  "region": "삼성 코엑스몰 B1",
+  "size": "A구역 10×4m (약 12평) · B구역 15×4m (약 18평), 높이 3m",
+  "sizeSrc": [
+   "코엑스 밀레니엄 광장 안내",
+   "https://www.coex.co.kr/en/plan-an-event/square/millennium/"
+  ],
+  "op": "코엑스 (공간 대관)",
+  "opSrc": [
+   "코엑스 밀레니엄 광장 안내",
+   "https://www.coex.co.kr/en/plan-an-event/square/millennium/"
+  ],
+  "rent": "코엑스 대표 1661-9001 · 공식 안내 기준 1일 850만 원 (VAT 별도, 평일·주말 동일)",
+  "past": [
+   [
+    "하츄핑 포토타임",
+    "2026.07.31~08.30",
+    "https://popga.co.kr/popup/8263"
+   ]
+  ],
+  "note": "팝업 위치가 밀레니엄 광장 프로모션 구역과 같은지는 확인이 필요합니다. 구조물 높이는 최대 3.5m이고 사전 협의가 필요합니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "lenovo",
+    "name": "레노버 × AMD 코엑스 팝업스토어"
+   }
+  ]
+ },
+ {
+  "key": "squareseongsu",
+  "name": "스퀘어 성수",
+  "ids": [
+   "stranger999"
+  ],
+  "region": "성수 성수이로20길 12",
+  "size": "203평 (실내 87평 · 실외 앞마당 116평)",
+  "sizeSrc": [
+   "헤이팝 공간 소개",
+   "https://heypop.kr/place/106994"
+  ],
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "헤이팝 공간 소개 페이지에서 확인 가능 · 운영사 확인 필요",
+  "past": [
+   [
+    "NCT ZONE 1주년 팝업",
+    "2025.01",
+    "https://letter.wepick.kr/popup/4434353"
+   ],
+   [
+    "KBO 팬 페스타",
+    "2025.04",
+    "https://letter.wepick.kr/post/906"
+   ]
+  ],
+  "note": "성수동 카페거리와 붙어 있는 1층 공간입니다. 999휴머니티 플래그십과 함께 운영했습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "stranger999",
+    "name": "999휴머니티 × 기묘한 이야기 'Friends Don't Lie' 팝업"
+   }
+  ]
+ },
+ {
+  "key": "stagebemill",
+  "name": "스테이지비밀 2F",
+  "ids": [
+   "digimon"
+  ],
+  "region": "홍대 동교로 161",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": [
+   "스테이지비밀 X 계정",
+   "https://x.com/stage_bemill"
+  ],
+  "rent": "미확인",
+  "past": [],
+  "note": "공식 X 계정 외에는 공간 정보를 찾지 못했습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "digimon",
+    "name": "디지몬 어드벤처: 함께하는 운명展"
+   }
+  ]
+ },
+ {
+  "key": "respong",
+  "name": "카페 리스퐁 (CAFE Re:SPONG) 4F",
+  "ids": [
+   "imas"
+  ],
+  "region": "홍대 양화로18안길 22 · 홍대입구역 도보 3분",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "CAFE Re:SPONG (서브컬처 IP 콜라보 카페)",
+  "opSrc": [
+   "잡코리아 채용 공고",
+   "https://m.jobkorea.co.kr/Recruit/GI_Read/49863391?sc=506"
+  ],
+  "rent": "대관 공간이 아니라 콜라보 카페. 일본 콜라보 카페와 IP 협업으로 운영",
+  "past": [
+   [
+    "아이돌마스터 SideM 레트로카페 콜라보 (첫 콜라보)",
+    "2026.10.08~10.21",
+    "https://popga.co.kr/popup/9092"
+   ]
+  ],
+  "note": "",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "imas",
+    "name": "아이돌마스터 신데렐라 걸즈 콜라보 카페 'Rose Tea Parlor'"
+   }
+  ]
+ },
+ {
+  "key": "uiwang",
+  "name": "롯데프리미엄아울렛 의왕점 GF 광장",
+  "ids": [
+   "bread"
+  ],
+  "region": "경기 의왕",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "롯데쇼핑",
+  "opSrc": [
+   "롯데프리미엄아울렛 의왕점",
+   "https://www.lotteshopping.com/store/main?cstrCd=0406"
+  ],
+  "rent": "아울렛 직접 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "넘버블록스 팝업",
+    "2026.10",
+    "https://blog.naver.com/PostView.naver?blogId=moongseo&logNo=224435392123"
+   ],
+   [
+    "월드콘 40주년 팝업 (GF 스타벅스 앞)",
+    "2026.11",
+    "https://www.instagram.com/p/De4CbHxGLWZ/"
+   ]
+  ],
+  "note": "키즈·가족 대상 팝업이 자주 열립니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "bread",
+    "name": "브레드이발소 크리스마스 베이커리 타운 (XR 체험존)"
+   }
+  ]
+ },
+ {
+  "key": "sinchon",
+  "name": "현대백화점 신촌점 B2 팝업스튜디오",
+  "ids": [
+   "anilabs"
+  ],
+  "region": "신촌 서대문구 신촌로 83",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "현대백화점",
+  "opSrc": [
+   "현대백화점 신촌점",
+   "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00127000"
+  ],
+  "rent": "백화점 직접 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "햄깅 팝업 & 사인회 (유플렉스 B2)",
+    "2024.12.27~2025.01.09",
+    "https://blog.naver.com/choihonney/223707881746"
+   ],
+   [
+    "태민 팝업 (본관 B2 팝업스튜디오)",
+    "2026.09.11~09.17",
+    "https://www.instagram.com/reel/DdQv7UeTu42/"
+   ]
+  ],
+  "note": "",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "anilabs",
+    "name": "애니랩스 팝업스토어"
+   }
+  ]
+ },
+ {
+  "key": "toegye",
+  "name": "퇴계로20길 24, 4층",
+  "ids": [
+   "hochi"
+  ],
+  "region": "명동 서울 중구",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인",
+  "past": [],
+  "note": "검색으로 확인되는 정보가 없습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "hochi",
+    "name": "호치 × 스펙트럼 'HOCHI'S FIRE STATIONERY' 팝업"
+   }
+  ]
+ },
+ {
+  "key": "moaeku",
+  "name": "MOAE:KU 아이파크몰점",
+  "ids": [
+   "anatanara"
+  ],
+  "region": "용산 아이파크몰 리빙파크 6F",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "DR미디어 (MOAE:KU 운영)",
+  "opSrc": [
+   "MOAE:KU X 계정",
+   "https://x.com/MOAEKU2"
+  ],
+  "rent": "대관 공간이 아니라 IP 굿즈·전시 매장. 문의 moaeku@drmedia.kr",
+  "past": [
+   [
+    "후르츠 바스켓 × 모애쿠",
+    "2026.04",
+    "https://blog.naver.com/yoon77890/224249141247"
+   ]
+  ],
+  "note": "2026년 7월 리뉴얼로 매장이 넓어졌습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "anatanara",
+    "name": "「당신이라면 여유롭게 안을 수 있어요」 미니 팝업"
+   }
+  ]
+ },
+ {
+  "key": "upsquare",
+  "name": "울산 업스퀘어 5F",
+  "ids": [
+   "picktree"
+  ],
+  "region": "울산 남구",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "업스퀘어",
+  "opSrc": [
+   "업스퀘어 페이스북",
+   "https://www.facebook.com/upsquare.official/?locale=ko_KR"
+  ],
+  "rent": "대관 창구 미확인 · 4층에도 팝업존 운영",
+  "past": [],
+  "note": "이전 팝업 사례를 찾지 못했습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "picktree",
+    "name": "픽트리 캐릭터 팝업 (울산 업스퀘어 · 부산 삼정타워)"
+   }
+  ]
+ },
+ {
+  "key": "samjung",
+  "name": "부산 서면 삼정타워 11F",
+  "ids": [
+   "picktree"
+  ],
+  "region": "부산 부산진구 중앙대로 672",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "삼정타워",
+  "opSrc": [
+   "삼정타워 인스타그램",
+   "https://www.instagram.com/samjung_tower/"
+  ],
+  "rent": "대관 창구 미확인 · 5층 팝업행사장도 운영",
+  "past": [
+   [
+    "애니메이트 카페 부산점 (11F)",
+    "2026.11.20~12.15",
+    "https://www.threads.com/@southtown_mag/post/DfZLf5Gk1wu"
+   ],
+   [
+    "프로세카 카페 (5F 팝업행사장)",
+    "2026.10",
+    "https://popga.co.kr/content/magazine/466"
+   ],
+   [
+    "모프샌드 팝업 (9F)",
+    "2026.01.17~03.02",
+    "https://blog.naver.com/thefruitfruit/224183883372"
+   ]
+  ],
+  "note": "층마다 애니·캐릭터 팝업이 열리는 부산 서면의 서브컬처 거점입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "picktree",
+    "name": "픽트리 캐릭터 팝업 (울산 업스퀘어 · 부산 삼정타워)"
+   }
+  ]
+ },
+ {
+  "key": "timessquare",
+  "name": "영등포 타임스퀘어 1F 아트리움",
+  "ids": [
+   "jigumarble"
+  ],
+  "region": "영등포 영중로 15",
+  "size": "1,487㎡ (약 450평)",
+  "sizeSrc": [
+   "패션비즈 기사",
+   "https://fashionbiz.co.kr/article/217727"
+  ],
+  "op": "타임스퀘어",
+  "opSrc": [
+   "타임스퀘어 페이스북",
+   "https://www.facebook.com/mall.timessquare/?locale=ko_KR"
+  ],
+  "rent": "몰 직접 운영 · 아트리움 A/B 구역으로 나눠 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "퍼니포천 소공인 가구전",
+    "2026.09.06~09.07",
+    "https://blog.naver.com/lemoni23/224402924136"
+   ],
+   [
+    "젠젠선물가게",
+    "2026.11.14~11.20",
+    "https://www.instagram.com/p/Dckyuxbk9UO/"
+   ],
+   [
+    "2026 타임스퀘어 크리스마스 마켓 (동시 운영)",
+    "2026.10.31~2027.01.03",
+    "https://popga.co.kr/popup/14551"
+   ]
+  ],
+  "note": "연 800회 이상의 공연·전시를 여는 실내 중앙 광장입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "jigumarble",
+    "name": "지구마불 세계여행4 팝업"
+   }
+  ]
+ }
+]
