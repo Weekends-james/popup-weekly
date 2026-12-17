@@ -370,16 +370,8 @@
   @keyframes markIn { from { opacity: 0; transform: translateY(-40%) rotate(-12deg); } to { opacity: 1; transform: translateY(-50%); } }
   @keyframes float { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(4deg); } }
 
-  .ticker { position: relative; margin: 0 calc(50% - 50vw) 0; background: var(--n-900); color: var(--white); overflow: hidden; white-space: nowrap; }
-  .ticker-track { display: inline-flex; animation: tick 48s linear infinite; padding: 16px 0; }
-  .ticker:hover .ticker-track { animation-play-state: paused; }
-  .ticker a { font-family: var(--ff-pret); font-weight: 700; font-size: 17px; text-decoration: none; color: var(--white); padding: 0 6px; transition: color .25s; }
-  .ticker a:hover { color: var(--orange); }
-  .ticker i { font-style: normal; color: var(--orange); padding: 0 18px; font-family: var(--ff-mont); font-weight: 700; }
-  .ticker .lbl { font-family: var(--ff-mont); font-weight: 700; font-size: 12px; letter-spacing: .1em; color: var(--orange); padding: 0 14px 0 28px; align-self: center; }
-  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-  .kpis { margin-top: 48px; border-top: 2px solid var(--n-900); }
+  .kpis { margin-top: 40px; border-top: 2px solid var(--n-900); }
   .kpi { position: relative; }
   .kpi::after { content: ""; position: absolute; left: 0; bottom: -1px; height: 3px; width: 100%; background: var(--orange); transform: scaleX(0); transform-origin: 0 50%; transition: transform .5s var(--ease); }
   .kpi:first-child::after { left: 0; }
@@ -461,13 +453,11 @@
     .item::before { left: -10px; }
   }
   @media (max-width: 600px) {
-    .ticker a { font-size: 15px; }
     .seg { font-size: 0; padding: 0; }
     .seg b { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     .item, .ven-card.rv { opacity: 1 !important; transform: none !important; }
-    .ticker-track { animation: none !important; }
     .seg { transition: none !important; }
   }
 </style>
@@ -501,8 +491,6 @@
       </div>
     </div>
   </section>
-
-  <div class="ticker" data-view="report" id="ticker" aria-label="이번 주 신규 팝업"><div class="ticker-track" id="tickerTrack"></div></div>
 
   <div class="kpis reveal" data-view="report" role="group" aria-label="이번 주 지표">
     <button class="kpi" data-jump="all"><div class="label">대상 팝업 (신규 오픈)</div><div class="value" data-count="19">0<small>건</small></div></button>
@@ -4445,13 +4433,6 @@ $("#devTable").addEventListener("click", e => { const a = e.target.closest("[dat
   // hero mark
   const mk = document.querySelector(".logo svg");
   if (mk) $("#heroMark").appendChild(mk.cloneNode(true));
-  // ticker
-  const names = POPUPS.map(p => `<a href="#report" data-open="${p.id}">${esc(p.name)}</a><i>/</i>`).join("");
-  $("#tickerTrack").innerHTML = `<span class="lbl">NEW THIS WEEK</span>${names}<span class="lbl">NEW THIS WEEK</span>${names}`;
-  $("#ticker").addEventListener("click", e => {
-    const a = e.target.closest("a[data-open]"); if (!a) return; e.preventDefault();
-    state.cat = "all"; state.q = ""; $("#q").value = ""; render(); openItem(a.dataset.open, true);
-  });
   // distribution bars
   const ORS = ["#FF671D", "#2D2D2D", "#FF9A5C", "#848484", "#FFC4A1", "#CBCBCB"];
   const tally = (key, top) => {
