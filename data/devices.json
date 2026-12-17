@@ -54,19 +54,6 @@
  {
   "week": "2026-12-w2",
   "label": "12월 2주차",
-  "id": "sanx",
-  "popup": "산엑스 유니버스 팝업스토어",
-  "type": "포토부스",
-  "device": "포토 부스",
-  "use": "캐릭터 포토 프롭스 6종 기념 촬영",
-  "vendor": "미공개",
-  "url": "",
-  "note": "",
-  "confirmed": false
- },
- {
-  "week": "2026-12-w2",
-  "label": "12월 2주차",
   "id": "codegeass",
   "popup": "코드기아스 시리즈 20주년 기념 팝업",
   "type": "포토카드 출력기",
@@ -101,32 +88,6 @@
   "vendor": "미공개",
   "url": "",
   "note": "대형 주사위 50cm 기성품 온라인 판매 사례 있음",
-  "confirmed": false
- },
- {
-  "week": "2026-12-w2",
-  "label": "12월 2주차",
-  "id": "loveactually",
-  "popup": "영화 '러브 액츄얼리' 팝업스토어",
-  "type": "룰렛·경품 추첨",
-  "device": "룰렛",
-  "use": "방문객 경품 이벤트",
-  "vendor": "미공개",
-  "url": "",
-  "note": "",
-  "confirmed": false
- },
- {
-  "week": "2026-12-w2",
-  "label": "12월 2주차",
-  "id": "loveactually",
-  "popup": "영화 '러브 액츄얼리' 팝업스토어",
-  "type": "기타",
-  "device": "커피차",
-  "use": "현장 음료 이벤트",
-  "vendor": "미공개",
-  "url": "",
-  "note": "",
   "confirmed": false
  }
 ]

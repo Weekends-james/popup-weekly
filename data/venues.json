@@ -3,8 +3,7 @@
   "key": "sfactory",
   "name": "에스팩토리 D동",
   "ids": [
-   "disney",
-   "p20311"
+   "disney"
   ],
   "region": "성수 연무장15길 11",
   "size": "1층 570평 (워시·글라스하우스 포함) · 3층 430평",
@@ -37,12 +36,6 @@
     "label": "12월 2주차",
     "id": "disney",
     "name": "디즈니 스타라이트 빌리지"
-   },
-   {
-    "week": "2026-12-w2",
-    "label": "12월 2주차",
-    "id": "p20311",
-    "name": "바이브젠 웰니스 카페 팝업"
    }
   ]
  },
@@ -131,48 +124,6 @@
   ]
  },
  {
-  "key": "akhd2",
-  "name": "AK플라자 홍대 2F (POP IN AK)",
-  "ids": [
-   "sanx"
-  ],
-  "region": "홍대 마포구 양화로 188",
-  "size": "미확인",
-  "sizeSrc": null,
-  "op": "AK플라자 (애경)",
-  "opSrc": [
-   "팝가 11월 홍대 팝업",
-   "https://popga.co.kr/content/magazine/535"
-  ],
-  "rent": "백화점 직접 운영 · 대관 창구 미확인",
-  "past": [
-   [
-    "연도문구 팝업",
-    "2026.06.05~08.31",
-    "https://popga.co.kr/content/magazine/335"
-   ],
-   [
-    "크런치롤 페스티벌 → AGF 2026 연계 존",
-    "2026.11",
-    "https://www.instagram.com/reel/DgPJQwlxxZM/"
-   ],
-   [
-    "일본 공식 오리지널 굿즈 팝업",
-    "2026.11",
-    "https://popga.co.kr/content/magazine/535"
-   ]
-  ],
-  "note": "",
-  "reps": [
-   {
-    "week": "2026-12-w2",
-    "label": "12월 2주차",
-    "id": "sanx",
-    "name": "산엑스 유니버스 팝업스토어"
-   }
-  ]
- },
- {
   "key": "stagebemill",
   "name": "스테이지비밀 2F",
   "ids": [
@@ -231,43 +182,6 @@
   ]
  },
  {
-  "key": "sinchon",
-  "name": "현대백화점 신촌점 B2 팝업스튜디오",
-  "ids": [
-   "anilabs"
-  ],
-  "region": "신촌 서대문구 신촌로 83",
-  "size": "미확인",
-  "sizeSrc": null,
-  "op": "현대백화점",
-  "opSrc": [
-   "현대백화점 신촌점",
-   "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00127000"
-  ],
-  "rent": "백화점 직접 운영 · 대관 창구 미확인",
-  "past": [
-   [
-    "햄깅 팝업 & 사인회 (유플렉스 B2)",
-    "2024.12.27~2025.01.09",
-    "https://blog.naver.com/choihonney/223707881746"
-   ],
-   [
-    "태민 팝업 (본관 B2 팝업스튜디오)",
-    "2026.09.11~09.17",
-    "https://www.instagram.com/reel/DdQv7UeTu42/"
-   ]
-  ],
-  "note": "",
-  "reps": [
-   {
-    "week": "2026-12-w2",
-    "label": "12월 2주차",
-    "id": "anilabs",
-    "name": "애니랩스 팝업스토어"
-   }
-  ]
- },
- {
   "key": "offbeauty-seongsu",
   "name": "오프뷰티 성수 메가팩토리점",
   "ids": [
@@ -290,32 +204,6 @@
     "label": "12월 2주차",
     "id": "p20680",
     "name": "닥터브리드씨 READY FOR TAKEOFF 팝업"
-   }
-  ]
- },
- {
-  "key": "musinsakicks-seongsu",
-  "name": "무신사 킥스 성수",
-  "ids": [
-   "p20458"
-  ],
-  "region": "성수이로 96, B1–2F",
-  "size": "미확인",
-  "sizeSrc": null,
-  "op": "무신사",
-  "opSrc": [
-   "무신사 팝업 안내",
-   "https://www.musinsa.com/content/1576800810522826792"
-  ],
-  "rent": "무신사 오프라인 매장 내 입점형 팝업. 외부 대관 조건 미확인",
-  "past": [],
-  "note": "같은 팝업이 무신사 킥스 홍대(11위권 밖 17위)에서도 동시 운영",
-  "reps": [
-   {
-    "week": "2026-12-w2",
-    "label": "12월 2주차",
-    "id": "p20458",
-    "name": "블랙퍼플 팝업 @성수"
    }
   ]
  },
@@ -361,6 +249,48 @@
     "label": "12월 2주차",
     "id": "jigumarble",
     "name": "지구마불 세계여행4 팝업"
+   }
+  ]
+ },
+ {
+  "key": "akhd1",
+  "name": "AK플라자 홍대 1F 팝업존",
+  "ids": [
+   "codegeass"
+  ],
+  "region": "홍대 마포구 양화로 188 · 홍대입구역 4번 출구",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "AK플라자 (애경)",
+  "opSrc": [
+   "AK플라자 홍대 인스타그램",
+   "https://www.instagram.com/akplaza_hongdae/"
+  ],
+  "rent": "백화점 직접 운영 · 팝업존 대관 창구 미확인",
+  "past": [
+   [
+    "러블리본 × 핑크퐁크 팝업",
+    "2026.05.08~05.21",
+    "https://popga.co.kr/content/magazine/335"
+   ],
+   [
+    "가정교사 히트맨 리본 20주년 팝업",
+    "2026.08.17~09.01",
+    "https://popga.co.kr/content/magazine/385"
+   ],
+   [
+    "카비시 × 달빛천사 팝업",
+    "2026.11",
+    "https://popga.co.kr/content/magazine/535"
+   ]
+  ],
+  "note": "애니·서브컬처 팝업이 2주 단위로 계속 바뀌는 자리입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "codegeass",
+    "name": "코드기아스 시리즈 20주년 기념 팝업"
    }
   ]
  }
