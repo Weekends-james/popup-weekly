@@ -1,5 +1,556 @@
 [
  {
+  "key": "thecorner",
+  "name": "더 코너 (The CORNER)",
+  "ids": [
+   "metalcardbot",
+   "gomdoljjing"
+  ],
+  "region": "용산 아이파크몰 더 센터 6F",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "HDC아이파크몰",
+  "opSrc": [
+   "아이파크몰 공식 페이스북",
+   "https://www.facebook.com/IPARKmall/posts/-%EC%9E%A5%EC%86%8C-%EB%8D%94%EC%84%BC%ED%84%B0-6"
+  ],
+  "rent": "아이파크몰 직접 운영 · 대관 창구 미확인",
+  "past": [
+   [
+    "짱구는 못말려 팝업스토어",
+    "2023.02.17~02.28",
+    "https://m.blog.naver.com/yipi1000/223019536332"
+   ],
+   [
+    "우알롱 7주년 디자인실",
+    "2024.11.01~11.14",
+    "https://www.facebook.com/IPARKmall/posts/-%EC%9E%A5%EC%86%8C-%EB%8D%94%EC%84%BC%ED%84%B0-6"
+   ],
+   [
+    "프로젝트 세카이 팝업",
+    "2026.05",
+    "https://popga.co.kr/content/magazine/278"
+   ],
+   [
+    "곰돌찡 토끼찡 마음 우체국",
+    "2026.12.18~12.27",
+    "https://fashionbiz.co.kr/article/231619"
+   ]
+  ],
+  "note": "아이파크몰은 문화센터가 빠진 자리에 팝업 공간을 더 만들 계획이라고 보도됐습니다 (뉴시스, 2026.05.27). 12월 2~3주차에 캐릭터 IP 팝업이 연속으로 열렸습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w2",
+    "label": "12월 2주차",
+    "id": "metalcardbot",
+    "name": "메탈카드봇 '별바다거인기록전 ARCHIVE 1'"
+   },
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "gomdoljjing",
+    "name": "곰돌찡 토끼찡 마음 우체국 팝업"
+   }
+  ]
+ },
+ {
+  "key": "spacegalleria-hd",
+  "name": "Space Galleria 서울 홍대 (AK플라자 홍대 3F)",
+  "ids": [
+   "alienstage"
+  ],
+  "region": "홍대 마포구 양화로 188 AK플라자 홍대 3층 · 홍대입구역 4번 출구",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "대원미디어 (애니메이트 계열 전시 브랜드 Space Galleria)",
+  "opSrc": [
+   "Space Galleria 서울 공식",
+   "https://spacegalleria.co.kr/"
+  ],
+  "rent": "전용 전시장 직접 운영 · 외부 대관 정보 없음",
+  "past": [
+   [
+    "타네무라 아리나 30주년 기념전",
+    "2026.10.03~12.06",
+    "https://spacegalleria.co.kr/exhibition/38"
+   ],
+   [
+    "WIND BREAKER 5th ANNIVERSARY EXHIBITION",
+    "2026.07.09~08.23",
+    "https://spacegalleria.co.kr/exhibition/30"
+   ],
+   [
+    "Limbus Company -지옥편- EXHIBITION",
+    "2026.04.23~06.28",
+    "https://spacegalleria.co.kr/exhibition/31"
+   ],
+   [
+    "NIKKE 2nd Exhibition BIG THREE IN THE ARK",
+    "2026.02.12~04.12",
+    "https://spacegalleria.co.kr/exhibition/29"
+   ],
+   [
+    "BanG Dream! 10주년의 궤적展",
+    "2025.12.04~2026.02.01",
+    "https://spacegalleria.co.kr/exhibition/28"
+   ],
+   [
+    "5등분의 신부展 MESSAGE petit (개관전)",
+    "2025.02.22~04.06",
+    "https://spacegalleria.co.kr/exhibition/24"
+   ]
+  ],
+  "note": "일본 애니메이트 Space Galleria 순회 전시를 받아 오는 유료 서브컬처 전시장입니다. 같은 건물 1F 팝업존(akhd1)과 별개 공간입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "alienstage",
+    "name": "에일리언 스테이지 전시 - 표면과 이면 (ALIEN STAGE EXHIBITION -表裏-)"
+   }
+  ]
+ },
+ {
+  "key": "collabo-hannam",
+  "name": "꼴라보하우스 한남 (이태원로49길 37)",
+  "ids": [
+   "skzoo"
+  ],
+  "region": "용산 이태원로49길 37 (한남동)",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인 (같은 주소에 낫배드커피 입점)",
+  "past": [
+   [
+    "바자하우스 전시 - 하퍼스 바자",
+    "2026.08.07~08.08",
+    "https://popga.co.kr/popup/8209"
+   ],
+   [
+    "조니워커 블루 팝업 (낫배드커피)",
+    "2026.08.22~09.05",
+    "https://popga.co.kr/popup/8444"
+   ]
+  ],
+  "note": "한남동 패션·주류·매거진 브랜드 행사가 단기로 열리는 복합 공간입니다. 외부 마당에 대형 파사드를 세울 수 있습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "skzoo",
+    "name": "Stray Kids X SKZOO 팝업 - RUN IT & STAY in Winter Village"
+   }
+  ]
+ },
+ {
+  "key": "maru-hongdae",
+  "name": "마루빌딩 1F (홍대 월드컵로8길)",
+  "ids": [
+   "muheun"
+  ],
+  "region": "홍대 마포구 월드컵로8길 69 (서교동)",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인",
+  "past": [
+   [
+    "홍실 퀘스트 팝업 @홍대",
+    "2026.08.06~08.17",
+    "https://popga.co.kr/popup/7919"
+   ]
+  ],
+  "note": "웹툰·서브컬처 IP 단기 팝업이 2주 안팎으로 열리는 건물입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "muheun",
+    "name": "무흔의 밤 팝업스토어 (NIGHT OF MUHEUN)"
+   }
+  ]
+ },
+ {
+  "key": "insacentral",
+  "name": "인사센트럴뮤지엄 (안녕인사동 B1)",
+  "ids": [
+   "carbot"
+  ],
+  "region": "종로 인사동길 49 안녕인사동 B1 · 안국역 6번 출구 도보 5분",
+  "size": "약 800평(2,810㎡) (2019년 기사 기준)",
+  "sizeSrc": [
+   "정글 매거진(2019)",
+   "https://www.jungle.co.kr/magazine/201348"
+  ],
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인",
+  "past": [
+   [
+    "미피 70주년 생일 기념전",
+    "2024.11.21~2025.08.17",
+    "https://popga.co.kr/popup/563"
+   ],
+   [
+    "미니언즈 특별전",
+    "2019.10.22~2020.03.15",
+    "https://www.jungle.co.kr/magazine/201348"
+   ]
+  ],
+  "note": "인사동 단일 관 최대급 지하 전시장입니다. 캐릭터 IP 장기 전시와 시즌 팝업에 쓰입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "carbot",
+    "name": "안녕, 크리스마스 마켓: 가스파드와 리사 & 헬로카봇"
+   }
+  ]
+ },
+ {
+  "key": "dongwonip",
+  "name": "성수 동원아이피",
+  "ids": [
+   "jesuscafe"
+  ],
+  "region": "성수 아차산로5길 24-14",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인 (대관 공간으로 사용된 사례만 확인)",
+  "past": [
+   [
+    "ZUTOMAYO INTENSE II IN SEOUL POPUP STORE",
+    "2026.03.12~03.29",
+    "https://popga.co.kr/content/magazine/117"
+   ],
+   [
+    "킥둥쓰 팝업 (KICKDOONGS)",
+    "2026.10.09~10.18",
+    "https://popga.co.kr/content/magazine/429"
+   ]
+  ],
+  "note": "성수 아차산로 이면 도로의 팝업 대관 공간입니다. 2026년 아티스트·캐릭터 팝업 사용 이력이 있습니다. 예생카 부산(로베오네, 금정구 금강로321번길 15)·전주(커피디딤)는 카페 형식으로 별도 운영.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "jesuscafe",
+    "name": "2026 예수님 생일카페 (예생카) @성수·부산·전주"
+   }
+  ]
+ },
+ {
+  "key": "doremi-seongsu",
+  "name": "도레미약국 성수점 1층",
+  "ids": [
+   "pyderin"
+  ],
+  "region": "성수 성수동2가 320-1 (대림창고 건너편)",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "도레미약국 (약국 매장 내 입점형)",
+  "opSrc": [
+   "팝가 상세",
+   "https://popga.co.kr/popup/20989"
+  ],
+  "rent": "미확인",
+  "past": [],
+  "note": "성수역 3번 출구 약 300m 약국 매장입니다. 더마·약국 화장품 브랜드가 매장 일부를 팝업으로 씁니다. 피더린은 12.25~29 혼약국(연무장길 60)으로 이어서 운영.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "pyderin",
+    "name": "피더린 The Blue Christmas 팝업 (성수 도레미약국)"
+   }
+  ]
+ },
+ {
+  "key": "yeonmujang106",
+  "name": "성수 연무장길 106 (공간명 미확인)",
+  "ids": [
+   "rumiddung"
+  ],
+  "region": "성수 연무장길 106",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인",
+  "past": [],
+  "note": "성수역 3번 출구 도보 약 10분, 연무장길 동쪽 구간입니다. 공간명·이전 사용 이력은 확인하지 못함.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "rumiddung",
+    "name": "루미뚱이 성수 팝업 - 메리 머드 크리스마스"
+   }
+  ]
+ },
+ {
+  "key": "ohouse-bukchon",
+  "name": "오늘의집 북촌 1층 커넥트 라운지",
+  "ids": [
+   "kyunghouse"
+  ],
+  "region": "종로 북촌로5길 11",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "오늘의집 (버킷플레이스)",
+  "opSrc": [
+   "벤처스퀘어",
+   "https://www.venturesquare.net/1120662/"
+  ],
+  "rent": "미확인 (공개 대관료 없음)",
+  "past": [
+   [
+    "브랜든 팝업 (1층 커넥트라운지)",
+    "3.13~3.29 (연도 미확인)",
+    "https://popga.co.kr/popup/5902"
+   ]
+  ],
+  "note": "오늘의집 오프라인 공간 1층 라운지입니다. 리빙·소상공인 브랜드 팝업에 쓰이며 지하 1층 layer 쇼룸, 2층 전시 공간이 함께 있습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "kyunghouse",
+    "name": "경사난 집들이 팝업"
+   }
+  ]
+ },
+ {
+  "key": "understand-artstand",
+  "name": "언더스탠드에비뉴 아트스탠드",
+  "ids": [
+   "lotterby"
+  ],
+  "region": "성수 왕십리로 63 (서울숲)",
+  "size": "326㎡ (약 103평), 수용 100명",
+  "sizeSrc": [
+   "헤이팝 공간 정보",
+   "https://heypop.kr/place/107560"
+  ],
+  "op": "언더스탠드에비뉴 (대관 문의 understand_space@socialilab.net)",
+  "opSrc": [
+   "헤이팝 공간 정보",
+   "https://heypop.kr/place/107560"
+  ],
+  "rent": "대관 가능, 요금 별도 문의 (일정·인원에 따라 변동). 야외무대·중앙광장 1,170㎡도 대관",
+  "past": [],
+  "note": "서울숲 입구 컨테이너형 복합 공간의 전시·공연 홀입니다. 야외무대·중앙광장(1,170㎡)과 함께 대관 가능.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "lotterby",
+    "name": "로터비의 행운 빌리지 - 2026 복권기금 팝업"
+   }
+  ]
+ },
+ {
+  "key": "mmca-deoksugung",
+  "name": "국립현대미술관 덕수궁관",
+  "ids": [
+   "parisetranger"
+  ],
+  "region": "종로·중구 세종대로 99 (덕수궁 내)",
+  "size": "미확인 (1~4전시실 사용)",
+  "sizeSrc": null,
+  "op": "국립현대미술관 (자체 기획, 대관 아님)",
+  "opSrc": [
+   "국립현대미술관 전시 페이지",
+   "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhFlag=2&exhId=202601120002030"
+  ],
+  "rent": "대관 아님 · 미술관 자체 기획전 공간",
+  "past": [],
+  "note": "덕수궁 안 국립미술관 전시관입니다. 관람 시 덕수궁 입장료가 별도이며 대한문 입장 마감(20:00)이 야간 관람 동선에 영향을 줍니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "parisetranger",
+    "name": "파리(巴里)의 이방인"
+   }
+  ]
+ },
+ {
+  "key": "ssmadang-hongdae",
+  "name": "KT&G 상상마당 홍대 갤러리",
+  "ids": [
+   "yukjunseo"
+  ],
+  "region": "홍대 마포구 어울마당로 65",
+  "size": "미확인 (3·4·5층 사용)",
+  "sizeSrc": null,
+  "op": "KT&G 상상마당 (자체 기획 전시)",
+  "opSrc": [
+   "KT&G 상상마당 홍대",
+   "https://www.sangsangmadang.com/main/HD"
+  ],
+  "rent": "미확인 (공개 대관료 없음)",
+  "past": [
+   [
+    "류준열 사진전 'A Wind Runs Through It and Other Stories'",
+    "2023.11.10~2024.01.21",
+    "https://www.vogue.co.kr/2023/11/16/%ED%9D%90%EB%A5%B4%EB%8A%94-%EB%B0%94%EB%9E%8C%EC%B2%98%EB%9F%BC-%EB%A5%98%EC%A4%80%EC%97%B4-%EC%82%AC%EC%A7%84%EC%A0%84/"
+   ],
+   [
+    "크라잉넛 30주년 기획 전시 '말달리자'",
+    "2025.10.25~2026.01.31",
+    "https://www.heraldk.com/article/2025102001190429054"
+   ]
+  ],
+  "note": "KT&G가 운영하는 홍대 복합문화공간 갤러리입니다. 셀럽 아티스트의 무료 전시를 꾸준히 열어 왔고, 이전 전시는 네이버 사전예약 우선 입장으로 운영했습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "yukjunseo",
+    "name": "육준서 개인전 《천성(天性): NATURE》"
+   }
+  ]
+ },
+ {
+  "key": "hangaram-hall",
+  "name": "예술의전당 한가람미술관 1층 다목적홀",
+  "ids": [
+   "artbath"
+  ],
+  "region": "서초 남부순환로 2406 (예술의전당)",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "예술의전당",
+  "opSrc": [
+   "팝가 상세 (ART BATH 장소 표기)",
+   "https://popga.co.kr/popup/20241"
+  ],
+  "rent": "미확인 (대관 조건·대관료 공개 자료 미확인)",
+  "past": [],
+  "note": "한가람미술관 1층의 소규모 다목적홀입니다. 회당 20명 규모의 좌식 세션 프로그램에 쓰였고, 예술의전당 전시 관람객 주차 요금이 적용됩니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "artbath",
+    "name": "ART BATH 아트배스 Vol.1 | 아그네스 펠튼 에디션"
+   }
+  ]
+ },
+ {
+  "key": "lunafall",
+  "name": "루나폴 (LUNAFALL)",
+  "ids": [
+   "hpforest"
+  ],
+  "region": "제주 서귀포시 안덕면 일주서로 1836 (덕수리)",
+  "size": "약 12만 평 (판매 채널 표기)",
+  "sizeSrc": [
+   "와그 루나폴 상품 페이지",
+   "https://www.waug.com/ko/activities/166213"
+  ],
+  "op": "미확인 (루나폴 운영사 미확인 · 이번 체험은 WBGE 주최, Fever·닷밀 협력)",
+  "opSrc": [
+   "제주의소리",
+   "https://www.jejusori.net/news/articleView.html?idxno=509392"
+  ],
+  "rent": "미확인",
+  "past": [],
+  "note": "곶자왈 숲을 활용한 야간 디지털 테마파크입니다. 기존 조명 트레일 인프라 위에 글로벌 IP 체험을 얹은 첫 사례로, 주차 공간이 제한적입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "hpforest",
+    "name": "해리 포터™: 금지된 숲 체험 (제주)"
+   }
+  ]
+ },
+ {
+  "key": "debunk-hapjeong",
+  "name": "디벙크 합정",
+  "ids": [
+   "bepresent"
+  ],
+  "region": "합정 서울 마포구 성지1길 30 지하 1층 (합정동 366-1)",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "디벙크 (카페 공간, 운영사 미확인)",
+  "opSrc": [
+   "팝가 상세",
+   "https://popga.co.kr/popup/20865"
+  ],
+  "rent": "미확인",
+  "past": [],
+  "note": "합정역 7번 출구 도보 3분 지하 카페 공간입니다. 이번 팝업은 카페 음료 이용권을 입장료에 포함해 대기 공간으로 썼습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "bepresent",
+    "name": "비프레젠트 팝업 〈조금은 사적인 우리의 이야기: A Little Too Personal〉"
+   }
+  ]
+ },
+ {
+  "key": "scene-seongsu",
+  "name": "쎈느 (SCENE)",
+  "ids": [
+   "chatgpt"
+  ],
+  "region": "성수 연무장5길 20 (성수동2가 314-2)",
+  "size": "미확인 (2개 층 사용, 서플 현장 기사)",
+  "sizeSrc": null,
+  "op": "미확인",
+  "opSrc": null,
+  "rent": "미확인 (공개 대관료 없음)",
+  "past": [],
+  "note": "성수역 4번 출구 인근 성수 카페거리의 복합문화공간입니다. 외관이 독특해 브랜드 팝업이 자주 열리는 곳으로 알려져 있으나 이전 팝업 목록은 확인하지 못했습니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "chatgpt",
+    "name": "챗GPT 팝업 - 닷생본부"
+   }
+  ]
+ },
+ {
+  "key": "sf-hanam-atrium",
+  "name": "스타필드 하남 센트럴 아트리움",
+  "ids": [
+   "bydxmas"
+  ],
+  "region": "하남 경기 하남시 미사대로 750 스타필드 하남",
+  "size": "미확인",
+  "sizeSrc": null,
+  "op": "스타필드 하남 (대관 창구 미확인)",
+  "opSrc": null,
+  "rent": "미확인 (공개 대관료 없음)",
+  "past": [
+   [
+    "BYD 팝업스토어 (DT네트웍스, 설 연휴)",
+    "2026.02.17~02.22",
+    "https://magazine.hankyung.com/business/article/202602122641b"
+   ]
+  ],
+  "note": "몰 중앙 아트리움으로 대형 미디어타워 크리스마스 트리가 있습니다. 2월 BYD 팝업은 스타필드 하남 내 정확한 위치가 기사에 없어 같은 자리인지는 미확인입니다.",
+  "reps": [
+   {
+    "week": "2026-12-w3",
+    "label": "12월 3주차",
+    "id": "bydxmas",
+    "name": "BYD 크리스마스 빌리지 with RYAN"
+   }
+  ]
+ },
+ {
   "key": "sfactory",
   "name": "에스팩토리 D동",
   "ids": [
@@ -78,48 +629,6 @@
     "label": "12월 2주차",
     "id": "slamdunk",
     "name": "슬램덩크 디 오리진 팝업"
-   }
-  ]
- },
- {
-  "key": "thecorner",
-  "name": "더 코너 (The CORNER)",
-  "ids": [
-   "metalcardbot"
-  ],
-  "region": "용산 아이파크몰 더 센터 6F",
-  "size": "미확인",
-  "sizeSrc": null,
-  "op": "HDC아이파크몰",
-  "opSrc": [
-   "아이파크몰 공식 페이스북",
-   "https://www.facebook.com/IPARKmall/posts/-%EC%9E%A5%EC%86%8C-%EB%8D%94%EC%84%BC%ED%84%B0-6"
-  ],
-  "rent": "아이파크몰 직접 운영 · 대관 창구 미확인",
-  "past": [
-   [
-    "짱구는 못말려 팝업스토어",
-    "2023.02.17~02.28",
-    "https://m.blog.naver.com/yipi1000/223019536332"
-   ],
-   [
-    "우알롱 7주년 디자인실",
-    "2024.11.01~11.14",
-    "https://www.facebook.com/IPARKmall/posts/-%EC%9E%A5%EC%86%8C-%EB%8D%94%EC%84%BC%ED%84%B0-6"
-   ],
-   [
-    "프로젝트 세카이 팝업",
-    "2026.05",
-    "https://popga.co.kr/content/magazine/278"
-   ]
-  ],
-  "note": "아이파크몰은 문화센터가 빠진 자리에 팝업 공간을 더 만들 계획이라고 보도됐습니다 (뉴시스, 2026.05.27).",
-  "reps": [
-   {
-    "week": "2026-12-w2",
-    "label": "12월 2주차",
-    "id": "metalcardbot",
-    "name": "메탈카드봇 '별바다거인기록전 ARCHIVE 1'"
    }
   ]
  },
