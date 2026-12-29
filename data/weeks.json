@@ -1,5 +1,18 @@
 [
  {
+  "slug": "2026-12-w4",
+  "label": "12월 4주차",
+  "period": "2026.12.21-12.27",
+  "count": 23,
+  "top": [
+   "듀오링고 듀오마트 서울 (DUOMART SEOUL)",
+   "몬치치 해피 윈터 팝업",
+   "성수 윈터 뷰티 트립 (Seongsu Winter Beauty Trip)"
+  ],
+  "cover": "https://cdn.playforum.net/news/photo/202612/636197_69584_3049.jpg",
+  "basis": "체험·전시형 신규 오픈"
+ },
+ {
   "slug": "2026-12-w3",
   "label": "12월 3주차",
   "period": "2026.12.14-12.20",
